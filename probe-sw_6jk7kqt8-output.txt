@@ -1,0 +1,27 @@
+CPI-U Aug-1971=40.8  Nov-2026=336.040  cash $1 retained 12.1% of purchasing power
+World GDP 2025=$118.6T nominal; cumulative 1972-2025 output =$4053T in Nov-2026 USD (undiscounted)
+Broad money/GDP 1971=64.4% -> 2024=135.5%; private credit/GDP 1971=73.2% -> 2024=140.1%
+
+A gross negative output gap (1971-2019 trend 3.07%/yr, excl. 2020-21) = $33.5T  [alt trend71-25 $19.3T; incl. pandemic $45.1T]
+  cross-check Laeven-Valencia: 164 episodes x 23.2% median output loss x 1.0% of avg world GDP ($75T) = $28.6T gross
+B Bailey DWL low/base/high = $1.63T / $4.54T / $6.82T (panel coverage $3859T of $4053T cumulative GDP)
+  sensitivity: cap pi at 20% -> $3.03T; cap 100% -> $5.96T; counterfactual pi=0% -> $8.52T; pi=4% -> $2.94T
+C excess-credit intermediation gross (unit cost 1.5/1.75/2%) = $28.5T/$33.3T/$38.0T; waste share 10/20/35% -> $2.85T/$6.66T/$13.31T
+  sensitivity: baseline credit=90% of GDP instead of 1971's 73.2% -> base $4.53T
+D cum. remittances $21.3T, excess over 3% target $0.71T gross; cum. exports $1010T
+  D low/base/high = $0.38T/$0.76T/$1.34T
+E fiscal excess-burden wedge low/base/high = $0.05T/$0.44T/$1.68T (gross fiscal cost at base size = $8.7T, a transfer, not counted)
+
+=== LEDGER 1: REAL RESOURCE / OUTPUT LOSSES (Nov-2026 USD trillions) ===
+category                                         low    base    high
+A boom-bust output gap x alpha                  3.35    8.38   13.40
+B inflation deadweight (Bailey)                 1.63    4.54    6.82
+C excess intermediation waste                   2.85    6.66   13.31
+D payment/FX friction                           0.38    0.76    1.34
+E crisis fiscal excess burden                   0.05    0.44    1.68
+TOTAL                                           8.26   20.78   36.56
+base = 0.51% of cumulative 1972-2025 world output; 18% of one year (2025) of world GDP
+sensitivity: alpha=0 -> base $12.0T; alpha=0.50 -> $29.6T; drop C entirely -> $14.1T
+
+=== LEDGER 2: TRANSFERS (memo only, excluded from total) ===
+Inflation tax on broad money, country panel (pi capped 100%): $100.6T over covered GDP of $2911T (72% coverage; gross, before deposit-interest compensation)
